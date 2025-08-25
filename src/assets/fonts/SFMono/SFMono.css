@@ -1,0 +1,55 @@
+/** =================== SFMono =================== **/
+
+/** SFMono Regular **/
+@font-face {
+  font-family: "SF Mono";
+  font-weight: 400;
+  font-style: normal;
+  src: url("SFMono-Regular.woff2") format("woff2"),
+       url("SFMono-Regular.woff") format("woff");
+}
+
+/** SFMono Regular-Italic **/
+@font-face {
+  font-family: "SF Mono";
+  font-weight: 400;
+  font-style: italic;
+  src: url("SFMono-RegularItalic.woff2") format("woff2"),
+       url("SFMono-RegularItalic.woff") format("woff");
+}
+
+/** SFMono Medium **/
+@font-face {
+  font-family: "SF Mono";
+  font-weight: 500;
+  font-style: normal;
+  src: url("SFMono-Medium.woff2") format("woff2"),
+       url("SFMono-Medium.woff") format("woff");
+}
+
+/** SFMono Medium-Italic **/
+@font-face {
+  font-family: "SF Mono";
+  font-weight: 500;
+  font-style: italic;
+  src: url("SFMono-MediumItalic.woff2") format("woff2"),
+       url("SFMono-MediumItalic.woff") format("woff");
+}
+
+/** SFMono SemiBold **/
+@font-face {
+  font-family: "SF Mono";
+  font-weight: 600;
+  font-style: normal;
+  src: url("SFMono-SemiBold.woff2") format("woff2"),
+       url("SFMono-SemiBold.woff") format("woff");
+}
+
+/** SFMono SemiBold-Italic **/
+@font-face {
+  font-family: "SF Mono";
+  font-weight: 600;
+  font-style: italic;
+  src: url("SFMono-SemiBoldItalic.woff2") format("woff2"),
+       url("SFMono-SemiBoldItalic.woff") format("woff");
+}
